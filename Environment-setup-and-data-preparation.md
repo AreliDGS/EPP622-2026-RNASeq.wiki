@@ -23,7 +23,6 @@ ln -sf /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/reference/* referen
 
 # 4. Verify symbolic links and inspect sample metadata columns
 ls -lh raw_data/ reference/
-awk 'NR==1 {print \$7 "\t" \$4 "\t" \$2 "\t" \$9} NR>1 {print \$8 "\t" \$4 "\t" \$2 "\t" \$10}' raw_data/metadata.txt
 ```
 
 ## Software environment verification
