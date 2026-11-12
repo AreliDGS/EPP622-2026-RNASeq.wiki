@@ -15,8 +15,43 @@ The dataset originates from **BioProject PRJNA815365** (*"CPK28-NLP7 module inte
 <details>
 <summary>Code</summary>
 
-awk '{print $8 "\t" $4 "\t" $2 "\t" $10}' /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/metadata.txt
+# Learn about the data, list and enumerate the header of the metadata file
+```bash
+head -n 1 metadata.txt | awk '{for(i=1; i<=NF; i++) print i "\t" $i}'
+```
 
+```text
+1       study_accession
+2       sample_accession
+3       experiment_accession
+4       run_accession
+5       tax_id
+6       scientific_name
+7       library_name
+8       library_strategy
+9       read_count
+10      study_title
+11      experiment_alias
+12      fastq_ftp
+13      submitted_ftp
+14      sra_ftp
+15      sample_alias
+16      bam_ftp
+````
+# Print the columns to create the below table
+```bash
+awk '{print $8 "\t" $4 "\t" $2 "\t" $10}' /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/metadata.txt
+```
+
+```text
+library_strategy        run_accession   sample_accession        study_title
+Col_0h_rep1     SRR18313928     SAMN26586449    25963950
+Col_3h_rep1     SRR18313902     SAMN26586449    26889089
+Col_3h_rep2     SRR18313922     SAMN26586449    28472222
+Col_0h_rep3     SRR18313918     SAMN26586449    24861325
+Col_3h_rep3     SRR18313921     SAMN26586449    25054679
+Col_0h_rep2     SRR18313927     SAMN26586449    26387873
+```
 </details>
 
 | Sample ID | Condition | Timepoint | Replicate | SRA Run ID | BioSample | Read Pairs |
