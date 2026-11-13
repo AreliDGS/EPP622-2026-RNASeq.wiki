@@ -7,6 +7,7 @@ The dataset originates from **BioProject PRJNA815365** (*"CPK28-NLP7 module inte
 * **Student Name:** Areli Daniela Gonzalez Sandoval
 * **Compute Server:** ISAAC-NG Linux cluster, UTK property
 * **Test:** 4 (option 1)
+* **Course materials followed:** [EPP 575 RNA-Seq labs](https://github.com/ryandkuster/EPP_575_RNA_26/wiki) (Labs 02–07) and EPP 622 Modules 2.2–2.3 (fastp, samtools stats + MultiQC)
 
 ---
 
@@ -65,32 +66,36 @@ Col_0h_rep2     SRR18313927     SAMN26586449    26387873
 
 ---
 
+## Laboratory index
+The pipeline documentation is divided into independent modules; use the links below to navigate through each analysis phase:
+
 ## Laboratory Test Index
 The pipeline documentation is divided into independent modules; use the links below to navigate through each analysis phase:
 
 ### Initial phase and workspace setup
-* **0. Environment setup and data preparation**
+* [[0. Environment setup and data preparation|0.-Environment-setup-and-data-preparation]]
   * Directory infrastructure (`raw_data`, `reference`, `scripts`, `logs`, `results`), symbolic links to raw datasets, and Conda/module verification.
 
 ### Quality control and read preprocessing
-* **1. Initial quality control (FastQC + MultiQC)**
+* [[1. Initial quality control (FastQC + MultiQC)|1.-Initial-quality-control-(FastQC---MultiQC)]]
   * Quality evaluation of raw paired-end samples (`Col_0h` and `Col_3h` replicates).
-* **2. Read trimming and filtering (fastp)**
+* [[2. Read trimming and filtering (fastp)|2.-Read-trimming-and-filtering-(fastp)]]
   * Adapter removal, quality filtering, and post-trimming validation via FastQC + MultiQC.
 
 ### Alignment and read quantification
-* **3. Alignment to reference genome (STAR + samtools)**
+* [[3. Alignment to reference genome (STAR + samtools)|3.-Alignment-to-reference-genome-(STAR---samtools)]]
   * Mapping trimmed reads against the *Arabidopsis thaliana* TAIR10.1 reference genome and extracting mapping metrics via `samtools stats` + MultiQC.
-* **4. Gene-level read quantification (featureCounts)**
+* [[4. Gene-level read quantification (featureCounts)|4.-Gene-level-read-quantification-(featureCounts)]]
   * Summarizing aligned reads per gene feature and evaluating assignment/unmapped/multimapping rates.
 
 ### Differential expression and functional enrichment
-* **5. Differential gene expression analysis (DESeq2)**
+* [[5. Differential gene expression analysis (DESeq2)|5.-Differential-gene-expression-analysis-(DESeq2)]]
   * Statistical modeling, evaluation of *COR* and *CBF* cold-response genes, PCA, and Volcano plot visualization.
-* **6. Functional enrichment analysis (GO / KEGG)**
+* [[6. Functional enrichment analysis (GO + KEGG)|6.-Functional-enrichment-analysis-(GO---KEGG)]]
   * *One step past:* Gene Ontology and KEGG pathway over-representation analysis on significant DEGs using `clusterProfiler`.
 
-### Discussion 
+### Discussion
+* [[7. Reflection|7.-Reflection]]
   * Biological and technical reflection addressing *COR*/*CBF* regulation, `featureCounts` metrics, PCA clustering, and annotation effects.
 
 ---
@@ -99,10 +104,11 @@ The following absolute path locations target the required deliverable reports, a
 
 * **Pre-trimming MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/01_qc_raw/multiqc_raw_report.html`
 * **Post-trimming MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/02_trimmed/multiqc_trimmed_report.html`
+* **Raw vs trimmed MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/02_trimmed/multiqc_raw_and_trimmed_report.html`
 * **Sorted BAM alignments:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/03_alignment/*.Aligned.sortedByCoord.out.bam`
 * **STAR + samtools stats MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/03_alignment/multiqc_alignment_report.html`
 * **Gene counts matrix (`featureCounts`):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt`
+* **featureCounts assignment summary:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary`
 * **DESeq2 differential expression table:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/deseq2_results.csv`
+* ***CBF* and *COR* genes table:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/cor_cbf_genes.csv`
 * **Diagnostic & result plots (PCA, Volcano, GO/KEGG):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/` and `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/06_enrichment/`
-
-
