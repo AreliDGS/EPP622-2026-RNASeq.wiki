@@ -69,9 +69,6 @@ Col_0h_rep2     SRR18313927     SAMN26586449    26387873
 ## Laboratory index
 The pipeline documentation is divided into independent modules; use the links below to navigate through each analysis phase:
 
-## Laboratory Test Index
-The pipeline documentation is divided into independent modules; use the links below to navigate through each analysis phase:
-
 ### Initial phase and workspace setup
 * [[0. Environment setup and data preparation|0.-Environment-setup-and-data-preparation]]
   * Directory infrastructure (`raw_data`, `reference`, `scripts`, `logs`, `results`), symbolic links to raw datasets, and Conda/module verification.
