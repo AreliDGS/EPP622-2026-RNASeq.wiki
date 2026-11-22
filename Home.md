@@ -7,7 +7,7 @@ The dataset originates from **BioProject PRJNA815365** (*"CPK28-NLP7 module inte
 * **Student Name:** Areli Daniela Gonzalez Sandoval
 * **Compute Server:** ISAAC-NG Linux cluster, UTK property
 * **Test:** 4 (option 1)
-* **Course materials followed:** [EPP 575 RNA-Seq labs](https://github.com/ryandkuster/EPP_575_RNA_26/wiki) (Labs 02–07) and EPP 622 Modules 2.2–2.3 (fastp, samtools stats + MultiQC)
+* **Course materials followed:** [EPP 575 RNA-Seq labs](https://github.com/ryandkuster/EPP_575_RNA_26/wiki) (Labs 02–07) and EPP 622  Module 4 [RNA QC](https://github.com/mestato/EPP622_2026/wiki/RNA-QC), [STAR and Counting Reads](https://github.com/mestato/EPP622_2026/wiki/STAR-and-Counting-Reads), and [DESeq2](https://github.com/mestato/EPP622_2026/wiki/DESeq2-Lab)]
 
 ---
 
@@ -69,11 +69,11 @@ Col_0h_rep2     SRR18313927     SAMN26586449    26387873
 ## Laboratory index
 The pipeline documentation is divided into independent modules; use the links below to navigate through each analysis phase:
 
-### Initial phase and workspace setup
+### Workspace setup
 * [[0. Environment setup and data preparation|0.-Environment-setup-and-data-preparation]]
-  * Directory infrastructure (`raw_data`, `reference`, `scripts`, `logs`, `results`), symbolic links to raw datasets, and Conda/module verification.
+  * Directory infrastructure (`raw_data`, `reference`, `scripts`, `logs`, `results`), sym links to raw datasets, and Conda/module setup.
 
-### Quality control and read preprocessing
+### Quality control
 * [[1. Initial quality control (FastQC + MultiQC)|1.-Initial-quality-control-(FastQC---MultiQC)]]
   * Quality evaluation of raw paired-end samples (`Col_0h` and `Col_3h` replicates).
 * [[2. Read trimming and filtering (fastp)|2.-Read-trimming-and-filtering-(fastp)]]
@@ -93,11 +93,10 @@ The pipeline documentation is divided into independent modules; use the links be
 
 ### Discussion
 * [[7. Reflection|7.-Reflection]]
-  * Biological and technical reflection addressing *COR*/*CBF* regulation, `featureCounts` metrics, PCA clustering, and annotation effects.
-
+  
 ---
 
-The following absolute path locations target the required deliverable reports, alignments, matrices, and plots:
+Results path locations:
 
 * **Pre-trimming MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/01_qc_raw/multiqc_raw_report.html`
 * **Post-trimming MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/02_trimmed/multiqc_trimmed_report.html`
@@ -108,4 +107,4 @@ The following absolute path locations target the required deliverable reports, a
 * **featureCounts assignment summary:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary`
 * **DESeq2 differential expression table:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/star_featurecounts_results.csv`
 * **DESeq2 significant genes (padj < 0.05):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/star_featurecounts_sig_results.csv`
-* **Diagnostic & result plots (PCA, Volcano, GO/KEGG):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/` and `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/06_enrichment/`
+* **Enrichment result and plots (PCA, Volcano, GO/KEGG):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/` and `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/06_enrichment/`
