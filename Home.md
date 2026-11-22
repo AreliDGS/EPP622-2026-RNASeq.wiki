@@ -89,7 +89,7 @@ The pipeline documentation is divided into independent modules; use the links be
 * [[5. Differential gene expression analysis (DESeq2)|5.-Differential-gene-expression-analysis-(DESeq2)]]
   * Statistical modeling, evaluation of *COR* and *CBF* cold-response genes, PCA, and Volcano plot visualization.
 * [[6. Functional enrichment analysis (GO + KEGG)|6.-Functional-enrichment-analysis-(GO---KEGG)]]
-  * *One step past:* Gene Ontology and KEGG pathway over-representation analysis on significant DEGs using `clusterProfiler`.
+  * *One step past:* Gene Ontology and KEGG gene set enrichment (GSEA) on all genes ranked by log2 fold change and KEGG pathway over-representation analysis on significant DEGs using `clusterProfiler`.
 
 ### Discussion
 * [[7. Reflection|7.-Reflection]]
@@ -106,6 +106,6 @@ The following absolute path locations target the required deliverable reports, a
 * **STAR + samtools stats MultiQC report:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/03_alignment/multiqc_alignment_report.html`
 * **Gene counts matrix (`featureCounts`):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt`
 * **featureCounts assignment summary:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/04_counts/gene_counts.txt.summary`
-* **DESeq2 differential expression table:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/deseq2_results.csv`
-* ***CBF* and *COR* genes table:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/cor_cbf_genes.csv`
+* **DESeq2 differential expression table:** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/star_featurecounts_results.csv`
+* **DESeq2 significant genes (padj < 0.05):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/star_featurecounts_sig_results.csv`
 * **Diagnostic & result plots (PCA, Volcano, GO/KEGG):** `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/05_deseq2/` and `/lustre/isaac24/proj/UTK0505/agonza84/EPP622-2026-RNASeq/results/06_enrichment/`
