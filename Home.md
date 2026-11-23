@@ -38,7 +38,7 @@ head -n 1 metadata.txt | awk '{for(i=1; i<=NF; i++) print i "\t" $i}'
 14      sra_ftp
 15      sample_alias
 16      bam_ftp
-````
+```
 ```bash
 # Print the columns to create the below table
 awk '{print $8 "\t" $4 "\t" $2 "\t" $10}' /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/metadata.txt
