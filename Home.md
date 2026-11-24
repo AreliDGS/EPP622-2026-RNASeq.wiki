@@ -9,6 +9,12 @@ The dataset originates from **BioProject PRJNA815365** (*"CPK28-NLP7 module inte
 * **Test:** 4 (option 1)
 * **Course materials followed:** [EPP 575 RNA-Seq labs](https://github.com/ryandkuster/EPP_575_RNA_26/wiki) (Labs 02–07) and EPP 622:  Module 4 [RNA QC](https://github.com/mestato/EPP622_2026/wiki/RNA-QC), [STAR and Counting Reads](https://github.com/mestato/EPP622_2026/wiki/STAR-and-Counting-Reads), and [DESeq2](https://github.com/mestato/EPP622_2026/wiki/DESeq2-Lab)]
 
+
+<img width="600" alt="Arabidopsis thaliana" src="wiki_images/arabidopsis_thaliana_campbell.jpg" />
+
+**Figure X: *Arabidopsis thaliana*.** Photo © Gabriel Campbell, courtesy of the OregonFlora Field Photo Collection ([Linn County, Oregon, USA, 14 April 2010). Source: [OregonFlora](https://oregonflora.org/collections/individual/index.php?occid=1555707&fromtaxa=1). Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+
 ---
 
 ## Sample metadata overview
