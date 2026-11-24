@@ -2,7 +2,7 @@
 
 This project implements a pipeline to identify differentially expressed genes (DEGs) and enriched biological pathways in *Arabidopsis thaliana* responding to cold stress.
 
-The dataset originates from **BioProject PRJNA815365** (*"CPK28-NLP7 module integrates cold-induced Ca2+ signal and transcriptional reprogramming in Arabidopsis"*, Ding et al., 2022). Paired-end RNA-Seq libraries were sequenced from *Arabidopsis thaliana* Columbia-0 (Col-0) wild-type seedlings under normal temperature control conditions ($0\text{ h}$) and after $3\text{ h}$ of cold treatment ($4^\circ\text{C}$), with three biological replicates per condition ($N = 6$ samples, $12$ FASTQ files).
+The dataset originates from **BioProject PRJNA815365** (*"CPK28-NLP7 module integrates cold-induced Ca2+ signal and transcriptional reprogramming in Arabidopsis"*, Ding et al., 2022). Paired-end RNA-Seq libraries were sequenced from *Arabidopsis thaliana* Columbia-0 (Col-0) wild-type seedlings under normal temperature control conditions (0h and after 0h of cold treatment ($4^\circ\text{C}$), with three biological replicates per condition ($N = 6$ samples, $12$ FASTQ files).
 
 * **Student Name:** Areli Daniela Gonzalez Sandoval
 * **Compute Server:** ISAAC-NG Linux cluster, UTK property
